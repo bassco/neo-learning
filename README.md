@@ -57,6 +57,48 @@ git merge main
 | 12 | [Snippets](12-snippets/) | LuaSnip + friendly-snippets for Python, Lua, Terraform, JS |
 | 13 | [Which-key and Extras](13-which-key-and-extras/) | Discover keybindings, todo-comments, vim-be-good, sessions |
 
+## Key Notation
+
+Vim keybinding notation uses angle brackets for modifier keys and special keys. Here's how to read them:
+
+### Leader Key
+
+Your LazyVim config sets `<leader>` to **Space**. Whenever you see `<leader>` in a keybinding, press the spacebar first, then the remaining keys in sequence.
+
+Example: `<leader>bd` means press **Space**, then **b**, then **d**.
+
+### Modifier Keys
+
+| Notation | Meaning | macOS / Linux | Windows |
+|----------|---------|---------------|---------|
+| `<C-?>` | Control + key | `Ctrl + ?` | `Ctrl + ?` |
+| `<S-?>` | Shift + key | `Shift + ?` | `Shift + ?` |
+| `<A-?>` or `<M-?>` | Alt/Meta + key | `Option + ?` | `Alt + ?` |
+| `<D-?>` | Super/Command + key | `Cmd + ?` | `Win + ?` |
+
+### Common Examples from Module 01
+
+| Notation | You press |
+|----------|-----------|
+| `<C-h>` | `Ctrl + h` |
+| `<C-j>` | `Ctrl + j` |
+| `<S-h>` | `Shift + h` (i.e. capital H) |
+| `<S-l>` | `Shift + l` (i.e. capital L) |
+| `<C-Up>` | `Ctrl + Up Arrow` |
+| `<leader>\|` | `Space` then `\|` (Shift + backslash) |
+| `<leader><tab><tab>` | `Space` then `Tab` then `Tab` |
+
+### Special Keys
+
+| Notation | Key |
+|----------|-----|
+| `<CR>` | Enter / Return |
+| `<Esc>` | Escape |
+| `<Tab>` | Tab |
+| `<BS>` | Backspace |
+| `<Space>` | Spacebar |
+| `<Up>` `<Down>` `<Left>` `<Right>` | Arrow keys |
+
 ## Prerequisites
 
 - Neovim with LazyVim
