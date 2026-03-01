@@ -2,13 +2,42 @@
 
 A hands-on training program for learning neovim plugins, tailored to a LazyVim configuration.
 
-Each module has a README with a keybinding reference table and progressive exercises, along with practice files to edit freely. Reset any file with `git checkout -- <file>`.
+Each module has a README with a keybinding reference table and progressive exercises, along with practice files to edit freely.
 
 ## Getting Started
 
-1. Open `MENU.md` in neovim to track your progress
-2. Work through modules in order — earlier ones build foundations for later ones
-3. Check off modules in `MENU.md` as you complete them (`<leader>um` toggles rendered markdown)
+1. Create a practice branch and do all your work there:
+   ```sh
+   git checkout -b practice
+   ```
+2. Open `MENU.md` in neovim to track your progress
+3. Work through modules in order — earlier ones build foundations for later ones
+4. Check off modules in `MENU.md` as you complete them (`<leader>um` toggles rendered markdown)
+5. Commit your practice work as you go — it's your learning journal
+
+## Git Workflow
+
+The `main` branch holds the clean training material. The `practice` branch is where you work.
+
+```sh
+# Reset a single file to its original state
+git checkout main -- 09-macros/practice.txt
+
+# Reset an entire module
+git checkout main -- 02-surround/
+
+# See what you've changed from the original
+git diff main
+
+# Save your progress
+git add -A && git commit -m "completed module 01"
+```
+
+If the training material is updated on `main`, merge it into your practice branch:
+```sh
+git checkout practice
+git merge main
+```
 
 ## Modules
 
