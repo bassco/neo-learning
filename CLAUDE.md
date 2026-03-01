@@ -16,22 +16,6 @@ This is a neovim plugin training repository with 13 modules. Each module has a R
 - `practice` branch is for doing exercises and tracking progress
 - Reset files with `git checkout main -- <path>`
 
-## Commit Convention
-
-All commits must use [Conventional Commits](https://www.conventionalcommits.org/) syntax:
-
-```
-<type>(<optional scope>): <description>
-```
-
-Types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `style`, `ci`, `perf`
-
-Examples:
-- `feat: add module 14 for DAP debugging`
-- `docs: update README with new module`
-- `chore: add CLAUDE.md and skills`
-- `fix: correct keybinding in surround module`
-
 ## Conventions
 
 - READMEs use markdown tables for keybinding references
