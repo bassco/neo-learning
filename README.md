@@ -1,0 +1,35 @@
+# Neovim Plugin Training
+
+A hands-on training program for learning neovim plugins, tailored to a LazyVim configuration.
+
+Each module has a README with a keybinding reference table and progressive exercises, along with practice files to edit freely. Reset any file with `git checkout -- <file>`.
+
+## Getting Started
+
+1. Open `MENU.md` in neovim to track your progress
+2. Work through modules in order — earlier ones build foundations for later ones
+3. Check off modules in `MENU.md` as you complete them (`<leader>um` toggles rendered markdown)
+
+## Modules
+
+| # | Module | Focus |
+|---|--------|-------|
+| 01 | [Buffers and Splits](01-buffers-and-splits/) | Navigate between open files, splits, tabs, tmux panes |
+| 02 | [Surround](02-surround/) | Add, delete, change quotes/brackets/tags (mini.surround) |
+| 03 | [Flash and Motions](03-flash-and-motions/) | Labeled jumps, treesitter select, extended text objects (flash.nvim, mini.ai) |
+| 04 | [Telescope](04-telescope/) | Fuzzy find files, live grep, browse buffers and symbols |
+| 05 | [Neo-tree](05-neo-tree/) | File explorer sidebar — create, rename, move, delete files |
+| 06 | [LSP with Terraform](06-lsp-terraform/) | Go-to-definition, hover, diagnostics, snippets with AWS resources |
+| 07 | [LSP with Python](07-lsp-python/) | LSP navigation, code actions, formatting, venv-selector |
+| 08 | [Git Workflow](08-git-workflow/) | Gitsigns hunks, lazygit, search and replace (grug-far) |
+| 09 | [Macros](09-macros/) | Record, replay, edit, recursive macros |
+| 10 | [Treesitter Text Objects](10-treesitter-textobjects/) | Select and navigate functions, classes, parameters, tags |
+| 11 | [Vim-test and Tmux](11-vim-test-and-tmux/) | Run tests from neovim via tmux panes |
+| 12 | [Snippets](12-snippets/) | LuaSnip + friendly-snippets for Python, Lua, Terraform, JS |
+| 13 | [Which-key and Extras](13-which-key-and-extras/) | Discover keybindings, todo-comments, vim-be-good, sessions |
+
+## Prerequisites
+
+- Neovim with LazyVim
+- tmux (for modules 01, 11)
+- Language servers installed via Mason (terraform-ls, pyright, lua_ls)
