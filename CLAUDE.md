@@ -42,3 +42,4 @@ The user's neovim config is at `~/.config/nvim/` (LazyVim-based). Training modul
 | 11 Testing | vim-test, vimux |
 | 12 Snippets | LuaSnip, friendly-snippets |
 | 13 Extras | which-key, todo-comments, vim-be-good, persistence |
+| 14 cspell | nvim-lint, cspell |

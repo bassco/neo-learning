@@ -1,0 +1,43 @@
+Spell Checking Practice
+=======================
+
+This file contains a mix of correctly spelled words, intentional misspellings,
+and technical terms for practicing cspell in neovim.
+
+--- Section 1: Common Misspellings ---
+
+The devloper pushed a comit to the repositry yesterday.
+She recieved the notificaiton about the faild build.
+The configration file was updated with the corect values.
+We need to refator the authenication module before release.
+The deplyoment pipeline has several dependecies that need updating.
+
+--- Section 2: Technical Terms (should be added to word lists) ---
+
+Terraform uses HCL syntax for defining infrastructure as code.
+The Kubernetes pod was scheduled on a preemptible node.
+We configured OIDC authentication with our IdP provider.
+The GraphQL resolver handles batched dataloader requests.
+Redis streams provide pubsub functionality for microservices.
+
+--- Section 3: camelCase and Identifiers ---
+
+The getUserProfile function calls fetchAuthToken internally.
+We refactored handleWebhookPayload to use async middleware.
+The createVpcSubnet module outputs a routeTableId value.
+Check if isAuthenticated returns true before calling syncUserData.
+
+--- Section 4: Mixed Content ---
+
+TODO: Fix the bufer overflow in the parsre module
+FIXME: The spellchekcer is not catching erors in comments
+NOTE: All API endpoins require authenticaton headers
+HACK: Temporarly disabled validaiton to unblock the deplpyment
+
+--- Section 5: Domain-Specific Terms ---
+
+The SRE team configured Prometheus alertmanager rules.
+Istio sidecar proxies handle mTLS between services.
+ArgoCD syncs the GitOps repository every three minutes.
+Terragrunt wraps Terraform with DRY configuration patterns.
+Crossplane provisions cloud resources via Kubernetes CRDs.

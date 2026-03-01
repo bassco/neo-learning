@@ -17,6 +17,7 @@ Track your progress through each module. Open this file in neovim and use `<lead
 - [ ] [11 - Vim-test and Tmux](11-vim-test-and-tmux/README.md) — Run tests from neovim via tmux
 - [ ] [12 - Snippets](12-snippets/README.md) — Expand and navigate snippet templates
 - [ ] [13 - Which-key and Extras](13-which-key-and-extras/README.md) — Discover keybindings, TODOs, vim-be-good
+- [ ] [14 - cspell](14-cspell/README.md) — Spell checking with role-based word lists
 
 ## Tips
 
