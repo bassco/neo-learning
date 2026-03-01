@@ -1,0 +1,52 @@
+hello world
+say goodbye to old ways
+The variable name is important
+function_call argument1 argument2
+This needs to be wrapped in a div tag
+"change these double quotes to single quotes"
+(remove these parentheses)
+[swap these brackets for curly braces]
+The word IMPORTANT should be wrapped in strong tags
+url = www.example.com
+
+result = calculate value + offset
+data = fetch_from server_address port_number
+config = load settings.json
+
+{'key': "value"}
+{'name': "Alice", 'age': "30"}
+
+This sentence has no surrounding characters at all.
+Another bare sentence waiting for quotes.
+Yet another line that needs some brackets around it.
+
+The quick brown fox jumps over the lazy dog.
+Pack my box with five dozen liquor jugs.
+How vexingly quick daft zebras jump.
+
+title = My Awesome Blog Post
+author = Jane Smith
+category = technology
+
+function greet name
+  return Hello name
+end
+
+print message to the console
+log error to the file
+send response to the client
+
+<p>This paragraph is already in tags</p>
+This paragraph needs p tags
+This paragraph also needs p tags
+
+items = apple banana cherry date elderberry
+colors = red green blue yellow purple
+sizes = small medium large extra-large
+
+nested example: remove the inner quotes from {'key': "value"} carefully
+another nested: fix [[these [brackets]]] to be just [these brackets]
+
+WARNING this word should be in bold tags
+NOTE this should be wrapped in em tags
+TODO this should be wrapped in span tags with a class

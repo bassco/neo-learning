@@ -1,0 +1,82 @@
+# SECTION 1: Basic repetition - add quotes around each name
+John Smith
+Jane Doe
+Bob Johnson
+Alice Williams
+Charlie Brown
+Diana Prince
+Edward Norton
+Fiona Apple
+
+# SECTION 2: Format conversion - change these from comma-separated to bullet points
+apple, banana, cherry, date, elderberry
+fig, grape, honeydew, kiwi, lemon
+mango, nectarine, orange, papaya, quince
+
+# SECTION 3: Add line numbers to each line below
+First item in the list
+Second item in the list
+Third item in the list
+Fourth item in the list
+Fifth item in the list
+Sixth item in the list
+Seventh item in the list
+Eighth item in the list
+
+# SECTION 4: Convert these variable declarations from camelCase to snake_case
+let firstName = "John"
+let lastName = "Doe"
+let emailAddress = "john@example.com"
+let phoneNumber = "555-1234"
+let dateOfBirth = "1990-01-15"
+let homeAddress = "123 Main St"
+let zipCode = "12345"
+let countryCode = "US"
+
+# SECTION 5: Wrap each line in a function call: console.log("...")
+Hello World
+Goodbye World
+Testing Macros
+Learning Neovim
+Recording Sequences
+Playing Back Commands
+
+# SECTION 6: Convert this CSV to a markdown table
+Name,Age,City,Role
+Alice,30,New York,Engineer
+Bob,25,San Francisco,Designer
+Charlie,35,Chicago,Manager
+Diana,28,Boston,Developer
+Eve,32,Seattle,Analyst
+
+# SECTION 7: Create HTML list items from plain text
+Home
+About
+Services
+Portfolio
+Contact
+Blog
+FAQ
+Support
+
+# SECTION 8: Duplicate and modify - create getter/setter pairs
+name
+email
+age
+role
+address
+
+# SECTION 9: Complex - JSON object from plain lines
+username admin
+password secret123
+host localhost
+port 5432
+database myapp
+
+# SECTION 10: Recursive macro practice - add increasing indent
+Level one
+Level two
+Level three
+Level four
+Level five
+Level six

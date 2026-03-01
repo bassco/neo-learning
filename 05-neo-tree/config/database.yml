@@ -1,0 +1,33 @@
+# Database configuration
+# This file is used for neo-tree exercises
+
+development:
+  adapter: postgresql
+  host: localhost
+  port: 5432
+  database: myapp_dev
+  username: dev_user
+  password: dev_password
+  pool: 5
+  timeout: 5000
+
+test:
+  adapter: postgresql
+  host: localhost
+  port: 5432
+  database: myapp_test
+  username: test_user
+  password: test_password
+  pool: 2
+  timeout: 3000
+
+production:
+  adapter: postgresql
+  host: db.example.com
+  port: 5432
+  database: myapp_prod
+  username: prod_user
+  pool: 20
+  timeout: 10000
+  ssl: true
+  connection_limit: 100

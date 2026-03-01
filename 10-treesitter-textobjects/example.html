@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Objects Practice</title>
+    <style>
+        body { font-family: sans-serif; margin: 2rem; }
+        .container { max-width: 800px; margin: 0 auto; }
+        .card { border: 1px solid #ddd; padding: 1rem; margin: 1rem 0; border-radius: 4px; }
+        .card-title { font-size: 1.25rem; font-weight: bold; }
+        .card-body { color: #666; }
+        .highlight { background-color: #fff3cd; padding: 0.25rem; }
+        .btn { padding: 0.5rem 1rem; border: none; border-radius: 4px; cursor: pointer; }
+        .btn-primary { background: #007bff; color: white; }
+        .btn-danger { background: #dc3545; color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Task Manager</h1>
+            <nav>
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#tasks">Tasks</a></li>
+                    <li><a href="#settings">Settings</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="dashboard">
+                <h2>Dashboard</h2>
+                <div class="card">
+                    <div class="card-title">Active Tasks</div>
+                    <div class="card-body">
+                        <p>You have <span class="highlight">5 pending tasks</span> to complete.</p>
+                        <p>Next deadline: <strong>March 15, 2026</strong></p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tasks">
+                <h2>Task List</h2>
+                <ul>
+                    <li>
+                        <span class="task-name">Fix authentication bug</span>
+                        <span class="task-priority">Critical</span>
+                        <button class="btn btn-primary">Edit</button>
+                        <button class="btn btn-danger">Delete</button>
+                    </li>
+                    <li>
+                        <span class="task-name">Update documentation</span>
+                        <span class="task-priority">Low</span>
+                        <button class="btn btn-primary">Edit</button>
+                        <button class="btn btn-danger">Delete</button>
+                    </li>
+                    <li>
+                        <span class="task-name">Add dark mode support</span>
+                        <span class="task-priority">High</span>
+                        <button class="btn btn-primary">Edit</button>
+                        <button class="btn btn-danger">Delete</button>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="settings">
+                <h2>Settings</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="theme">Theme</label>
+                        <select id="theme" name="theme">
+                            <option value="light">Light</option>
+                            <option value="dark">Dark</option>
+                            <option value="auto">Auto</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="notifications">Enable Notifications</label>
+                        <input type="checkbox" id="notifications" name="notifications" checked>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Save Settings</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>Task Manager v1.0 &mdash; Built with <span class="highlight">Neovim</span></p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+Database Systems
+
+Databases are the backbone of nearly every software application, from small
+personal projects to massive enterprise systems handling millions of transactions
+per second. Understanding database fundamentals is a non-negotiable skill for
+any serious software engineer.
+
+The RELATIONAL_MODEL, proposed by Edgar F. Codd in 1970, organizes data into
+tables (relations) with rows (tuples) and columns (attributes). SQL (Structured
+Query Language) became the standard interface for interacting with relational
+databases. Systems like PostgreSQL, MySQL, Oracle, and SQL Server dominate the
+relational landscape. The power of the relational model lies in its mathematical
+foundation: relational algebra and set theory.
+
+ACID properties guarantee reliable transaction processing. Atomicity ensures
+that transactions are all-or-nothing. Consistency ensures the database moves
+from one valid state to another. Isolation ensures concurrent transactions do
+not interfere with each other. Durability ensures that committed transactions
+survive system failures. These ACID_GUARANTEES are what make relational databases
+trustworthy for financial systems, healthcare records, and other critical data.
+
+NORMALIZATION is the process of organizing data to reduce redundancy and
+dependency. The normal forms -- 1NF, 2NF, 3NF, BCNF, and beyond -- provide
+progressively stricter rules for table design. While full normalization reduces
+anomalies, practical systems often use DENORMALIZED_TABLES for read performance,
+accepting some redundancy in exchange for faster queries.
+
+The rise of web-scale applications in the 2000s led to the NOSQL_MOVEMENT.
+Document stores (MongoDB), key-value stores (Redis), column-family stores
+(Cassandra), and graph databases (Neo4j) each optimize for specific access
+patterns. The CAP_THEOREM, articulated by Eric Brewer, states that a distributed
+system can provide at most two of three guarantees: Consistency, Availability,
+and Partition tolerance.
+
+INDEX_OPTIMIZATION is perhaps the single most impactful skill for database
+performance. B-tree indexes, hash indexes, and specialized indexes like GIN
+and GiST (in PostgreSQL) dramatically speed up queries when used correctly.
+However, every index adds write overhead, so the art lies in choosing the right
+indexes for your workload. Understanding QUERY_PLANS through EXPLAIN ANALYZE
+is essential for diagnosing slow queries.
+
+Modern databases increasingly blur the lines between relational and NoSQL.
+PostgreSQL supports JSONB columns for document-like storage. CockroachDB and
+TiDB offer distributed SQL. The NEWDB_LANDSCAPE continues to evolve rapidly,
+with each system making different trade-offs between consistency, performance,
+scalability, and developer experience.

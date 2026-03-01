@@ -1,0 +1,35 @@
+The History of Computing
+
+The story of computing stretches back centuries, from the abacus to the modern
+supercomputer. What began as a quest to automate arithmetic evolved into a
+revolution that reshaped every aspect of human civilization.
+
+In 1837, Charles Babbage designed the Analytical Engine, widely considered the
+first general-purpose computer concept. His collaborator, Ada Lovelace, wrote
+what many regard as the first computer program -- an algorithm for the Analytical
+Engine to compute Bernoulli numbers. The word ENIAC appears frequently in
+histories of computing, referring to the Electronic Numerical Integrator and
+Computer, completed in 1945 at the University of Pennsylvania.
+
+The transistor, invented at Bell Labs in 1947 by Bardeen, Brattain, and Shockley,
+replaced vacuum tubes and ushered in the second generation of computers. This
+TRANSISTOR_ERA marked a dramatic reduction in size, cost, and power consumption.
+Machines that once filled entire rooms could now fit in a single cabinet.
+
+The invention of the integrated circuit by Jack Kilby and Robert Noyce in the
+late 1950s led to the MICROCHIP_REVOLUTION. Silicon wafers carrying thousands
+(and eventually billions) of transistors enabled the personal computer boom of
+the 1970s and 1980s. Companies like Apple, IBM, and Commodore brought computing
+into homes and small businesses for the first time.
+
+The ARPANET, funded by the U.S. Department of Defense in 1969, laid the
+groundwork for the modern internet. What started as a network connecting four
+university computers grew into a global NETWORK_BACKBONE that now links billions
+of devices. Tim Berners-Lee's invention of the World Wide Web in 1989 at CERN
+transformed the internet from a research tool into a universal platform for
+communication, commerce, and culture.
+
+Today, computing continues to accelerate. Quantum computing, artificial
+intelligence, and edge computing represent the NEXT_FRONTIER of the field.
+The machines Babbage dreamed of have become pocket-sized devices more powerful
+than anything he could have imagined.

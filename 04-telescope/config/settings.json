@@ -1,0 +1,34 @@
+{
+  "_comment": "UNIQUE_ID_CONFIG — searchable marker for telescope grep exercises",
+  "_marker": "TELESCOPE_MARKER_GAMMA",
+  "apiUrl": "https://api.example.com/v2",
+  "timeout": 5000,
+  "retryCount": 3,
+  "features": {
+    "darkMode": true,
+    "notifications": true,
+    "analytics": false,
+    "experimentalSearch": true
+  },
+  "logging": {
+    "level": "info",
+    "format": "json",
+    "destination": "stdout"
+  },
+  "rateLimit": {
+    "maxRequests": 100,
+    "windowMs": 60000
+  },
+  "cors": {
+    "allowedOrigins": [
+      "https://app.example.com",
+      "https://admin.example.com"
+    ],
+    "allowCredentials": true
+  },
+  "cache": {
+    "ttl": 3600,
+    "maxSize": "512mb",
+    "strategy": "lru"
+  }
+}

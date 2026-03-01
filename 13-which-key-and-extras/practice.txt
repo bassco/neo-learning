@@ -1,0 +1,49 @@
+This file contains various TODO markers for practice with todo-comments.nvim
+
+Use ]t and [t to jump between them, or :TodoTelescope to search.
+
+Regular text here. Nothing special about this line.
+
+TODO: Implement the user authentication module
+This needs to handle both OAuth and password-based login.
+
+Some more regular text to space things out.
+This is just filler between the todo items.
+
+FIXME: The database connection pool leaks connections under heavy load
+Need to investigate the connection cleanup in the pool manager.
+
+More regular text here.
+
+HACK: Temporary workaround for the timezone bug - remove after v2.0
+We're manually offsetting by 1 hour to compensate for DST issues.
+
+NOTE: The API rate limit is set to 100 requests per minute
+This is documented in the API guidelines doc.
+
+Another paragraph of regular text.
+Just to make sure there's enough space between items.
+
+WARN: Deprecated function - will be removed in next major version
+Use the new process_v2() function instead.
+
+PERF: This query takes 3 seconds on large datasets
+Consider adding an index on the created_at column.
+
+TODO: Add unit tests for the payment processing module
+Priority: High - this is a critical path.
+
+FIXME: Race condition in the job queue consumer
+Multiple workers can pick up the same job simultaneously.
+
+NOTE: Environment variables are loaded from .env in development
+In production, they should be set via the deployment platform.
+
+TODO: Set up CI/CD pipeline for automated deployments
+Need to configure GitHub Actions workflow.
+
+HACK: Using setTimeout to wait for DOM update
+Should use MutationObserver or requestAnimationFrame instead.
+
+PERF: Image loading blocks the main thread
+Implement lazy loading for below-the-fold images.

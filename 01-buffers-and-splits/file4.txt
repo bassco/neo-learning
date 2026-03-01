@@ -1,0 +1,49 @@
+Operating Systems
+
+An operating system is the fundamental software layer that manages hardware
+resources and provides services to application programs. From the earliest batch
+processing systems to modern containerized microservices, operating systems have
+evolved dramatically while retaining core responsibilities.
+
+The KERNEL is the heart of any operating system. It manages CPU scheduling,
+memory allocation, device I/O, and inter-process communication. Monolithic
+kernels like Linux bundle all these services into a single address space for
+performance. Microkernels like Mach and L4 minimize the kernel, running most
+services in user space for better isolation and reliability. The KERNEL_DEBATE
+between these architectures has raged for decades, with hybrid approaches (like
+Windows NT and macOS's XNU) attempting to capture the best of both worlds.
+
+PROCESS_MANAGEMENT is one of the kernel's primary responsibilities. Each process
+gets its own virtual address space, file descriptors, and security context. The
+scheduler determines which process runs on which CPU core and for how long.
+Modern schedulers like Linux's CFS (Completely Fair Scheduler) use sophisticated
+algorithms to balance responsiveness, throughput, and fairness across thousands
+of competing processes.
+
+VIRTUAL_MEMORY abstracts physical RAM into a uniform address space for each
+process. The memory management unit (MMU) translates virtual addresses to
+physical addresses using page tables. When physical memory runs low, the kernel
+swaps pages to disk -- a process that can dramatically slow a system. The OOM
+(Out of Memory) killer is Linux's last-resort mechanism, terminating processes
+to prevent total system failure when MEMORY_PRESSURE becomes critical.
+
+FILE_SYSTEMS organize persistent data on storage devices. ext4, XFS, and Btrfs
+are common Linux file systems, each with different trade-offs. ext4 prioritizes
+stability and backward compatibility. XFS excels at handling large files and
+high-throughput workloads. Btrfs offers advanced features like snapshots,
+checksums, and built-in RAID. The choice of file system can have a dramatic
+impact on STORAGE_PERFORMANCE.
+
+CONTAINERIZATION, popularized by Docker in 2013, uses kernel features like
+namespaces and cgroups to create lightweight, isolated environments without the
+overhead of full virtual machines. Containers share the host kernel but have
+their own file system, network stack, and process tree. Orchestration platforms
+like Kubernetes manage fleets of containers across clusters of machines,
+handling DEPLOYMENT_SCALING automatically.
+
+The future of operating systems is being shaped by trends in security (hardware
+enclaves, capability-based security), performance (io_uring for async I/O,
+eBPF for programmable kernel extensions), and specialization (unikernels for
+single-application VMs). The UNIKERNEL_APPROACH compiles the application and a
+minimal OS into a single image, eliminating the overhead of a general-purpose
+kernel entirely.

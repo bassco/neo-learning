@@ -1,0 +1,38 @@
+# ADVANCED EXERCISE 1: Reorder function arguments
+# Record a macro to swap the first two arguments of each function call
+process(alpha, beta, gamma)
+transform(one, two, three)
+calculate(x, y, z)
+render(width, height, depth)
+connect(host, port, timeout)
+
+# ADVANCED EXERCISE 2: Extract values into variables
+# Turn: element.setAttribute("class", "highlight")
+# Into: const attr = "class"; const val = "highlight"; element.setAttribute(attr, val)
+element.setAttribute("class", "highlight")
+element.setAttribute("id", "main-content")
+element.setAttribute("data-type", "article")
+element.setAttribute("role", "button")
+element.setAttribute("aria-label", "Close")
+
+# ADVANCED EXERCISE 3: Multi-line macro
+# Convert each block into a Python dictionary entry
+# From:
+#   key: name
+#   value: John
+# To:
+#   "name": "John",
+key: name
+value: John
+
+key: email
+value: john@example.com
+
+key: age
+value: 30
+
+key: city
+value: New York
+
+key: role
+value: developer
